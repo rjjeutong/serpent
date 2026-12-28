@@ -7,8 +7,7 @@ game of that kind: own name, look and levels. Do not copy the name, art or level
 
 ## Status
 
-Built and tested locally 2026-12-28. NOT published yet: no repo, no home tile, no stats entry until Robert says yes.
-Planned address pocketgamehouse.com/serpent/ (repo `rjjeutong/serpent`, branch main, GitHub Pages).
+Live since 2026-12-28 at pocketgamehouse.com/serpent/ (repo `rjjeutong/serpent`, branch main, GitHub Pages; push to main deploys).
 
 ## Look
 
